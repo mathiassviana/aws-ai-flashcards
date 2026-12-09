@@ -1,0 +1,5 @@
+# Resultados salvos do Google Forms: contêm e-mail e notas pessoais — não versionar
+AWS*.html
+AWS*_files/
+*.pdf
+__pycache__/

@@ -1,0 +1,288 @@
+#217 Qual opção descreve embeddings no contexto de IA?
+  0) Um método para comprimir grandes conjuntos de dados
+  1) Um método de criptografia para proteger dados sensíveis
+  2) Um método para visualizar dados de alta dimensionalidade
+  3) Um método numérico de representação de dados em um espaço de dimensionalidade reduzida
+#218 Uma empresa está criando uma aplicação de IA para resumir livros de tamanhos variados. Durante os testes, a aplicação falha ao resumir alguns livros.
+Por que a aplicação falha ao resumir alguns livros?
+  0) A temperature está alta demais.
+  1) O modelo selecionado não suporta fine-tuning.
+  2) O valor de Top P está alto demais.
+  3) Os tokens de entrada excedem o tamanho do contexto do modelo.
+#219 Uma companhia aérea deseja criar um assistente de IA conversacional para responder perguntas sobre horários de voos, reservas e pagamentos. A empresa quer usar LLMs e uma base de conhecimento para criar uma interface de chatbot em texto.
+Qual solução atenderá a esses requisitos com o MENOR esforço de desenvolvimento?
+  0) Treinar modelos no Amazon SageMaker Autopilot.
+  1) Desenvolver um agente de Retrieval Augmented Generation (RAG) usando o Amazon Bedrock.
+  2) Criar uma aplicação Python usando o Amazon Q Developer.
+  3) Fazer fine-tuning de modelos no Amazon SageMaker JumpStart.
+#220 Para que serve a tokenização no processamento de linguagem natural (NLP)?
+  0) Para criptografar dados de texto
+  1) Para comprimir arquivos de texto
+  2) Para dividir o texto em unidades menores para processamento
+  3) Para traduzir texto entre idiomas
+#221 Qual opção é uma característica dos modelos de linguagem baseados em transformers?
+  0) Usam camadas convolucionais para aplicar filtros sobre a entrada e capturar padrões locais.
+  1) Conseguem processar apenas dados de texto.
+  2) Usam mecanismos de autoatenção (self-attention) para capturar relações contextuais.
+  3) Processam sequências de dados um elemento por vez em iterações cíclicas.
+#222 Uma empresa financeira usa sistemas de IA para obter o score de crédito de clientes no processo de solicitação de empréstimos. A empresa quer expandir para um novo mercado em outra região geográfica e precisa garantir que pode operar ali.
+Quais leis de conformidade a empresa deve revisar?
+  0) Leis locais de proteção de dados de saúde
+  1) Leis locais de proteção de dados de cartões de pagamento
+  2) Leis locais de privacidade na educação
+  3) Leis locais de responsabilização algorítmica
+#223 Uma empresa usa o Amazon Bedrock em sua aplicação de IA generativa e quer usar o Amazon Bedrock Guardrails para detectar e filtrar entradas de usuários e saídas do modelo que sejam nocivas.
+Quais categorias de conteúdo os guardrails conseguem filtrar? (Escolha duas.)
+  0) Ódio (Hate)
+  1) Política
+  2) Violência (Violence)
+  3) Jogos de azar
+  4) Religião
+#224 Qual cenário descreve um risco e uma limitação potenciais da engenharia de prompt no contexto de um modelo de IA generativa?
+  0) A engenharia de prompt não garante saídas sempre consistentes e determinísticas, eliminando a necessidade de validação.
+  1) A engenharia de prompt pode expor o modelo a vulnerabilidades como ataques de prompt injection.
+  2) Prompts bem projetados reduzem, mas não eliminam, o risco de envenenamento de dados ou sequestro do modelo.
+  3) A engenharia de prompt não garante que o modelo gere consistentemente saídas altamente confiáveis com dados do mundo real.
+#225 Uma editora criou uma solução baseada em Retrieval Augmented Generation (RAG) para que seus usuários interajam com o conteúdo publicado. Novo conteúdo é publicado diariamente, e a empresa quer oferecer uma experiência quase em tempo real.
+Quais etapas do pipeline de RAG a empresa deve implementar com processamento em lote offline para atender a esses requisitos? (Escolha duas.)
+  0) Geração de embeddings do conteúdo
+  1) Geração de embeddings das consultas dos usuários
+  2) Criação do índice de busca
+  3) Recuperação do conteúdo relevante
+  4) Geração da resposta para o usuário
+#226 Qual técnica divide uma tarefa complexa em subtarefas menores enviadas sequencialmente a um modelo de linguagem grande (LLM)?
+  0) One-shot prompting
+  1) Prompt chaining (encadeamento de prompts)
+  2) Tree of thoughts (árvore de pensamentos)
+  3) Retrieval Augmented Generation (RAG)
+#227 Um profissional de IA precisa melhorar a precisão de um modelo de geração de linguagem natural que usa dados de estoque que mudam rapidamente.
+Qual técnica melhorará a precisão do modelo?
+  0) Aprendizado por transferência (transfer learning)
+  1) Aprendizado federado (federated learning)
+  2) Retrieval Augmented Generation (RAG)
+  3) One-shot prompting
+#228 Uma empresa quer colaborar com vários institutos de pesquisa para desenvolver um modelo de IA. A empresa precisa de documentação padronizada do controle de versões do modelo e de um registro do seu desenvolvimento.
+Qual solução atende a esses requisitos?
+  0) Rastrear as mudanças do modelo usando Git.
+  1) Rastrear as mudanças do modelo usando o Amazon Fraud Detector.
+  2) Rastrear as mudanças do modelo usando o Amazon SageMaker Model Cards.
+  3) Rastrear as mudanças do modelo usando o Amazon Comprehend.
+#229 Uma empresa que usa vários modelos de ML quer identificar mudanças na qualidade original dos modelos para poder resolver eventuais problemas.
+Qual serviço ou recurso da AWS atende a esses requisitos?
+  0) Amazon SageMaker JumpStart
+  1) Amazon SageMaker HyperPod
+  2) Amazon SageMaker Data Wrangler
+  3) Amazon SageMaker Model Monitor
+#230 Qual é o propósito do chunking (fragmentação) em Retrieval Augmented Generation (RAG)?
+  0) Evitar limitações de armazenamento do banco de dados para documentos grandes, armazenando partes (chunks) do texto
+  1) Melhorar a eficiência evitando a necessidade de converter textos grandes em vector embeddings
+  2) Melhorar a relevância contextual dos resultados recuperados do índice vetorial
+  3) Diminuir o custo de armazenamento guardando partes (chunks) do texto
+#231 Uma empresa está desenvolvendo um assistente editorial com IA generativa. Na fase piloto, o uso é baixo e o desempenho não é uma preocupação. A empresa não consegue prever o uso após a implantação completa e quer minimizar os custos.
+Qual solução atenderá a esses requisitos?
+  0) Usar instâncias Amazon EC2 com GPU.
+  1) Usar o Amazon Bedrock com Provisioned Throughput.
+  2) Usar o Amazon Bedrock com On-Demand Throughput.
+  3) Usar o Amazon SageMaker JumpStart.
+#232 Uma empresa implantou uma aplicação de Retrieval Augmented Generation (RAG) no Amazon Bedrock que reúne notícias financeiras para newsletters diárias. Usuários relataram recentemente ideias com influência política nas newsletters.
+Qual guardrail do Amazon Bedrock pode identificar e filtrar esse conteúdo?
+  0) Word filters (filtros de palavras)
+  1) Denied topics (tópicos negados)
+  2) Sensitive information filters (filtros de informações sensíveis)
+  3) Content filters (filtros de conteúdo)
+#233 Uma empresa financeira está desenvolvendo um sistema que sinaliza possíveis fraudes em transações de cartão de crédito. Funcionários avaliarão os casos sinalizados, e a empresa quer minimizar o tempo gasto revisando casos que não são realmente fraude.
+Qual métrica de avaliação atende a esses requisitos?
+  0) Recall (revocação)
+  1) Acurácia
+  2) Precision (precisão)
+  3) Gráfico de lift
+#234 Uma empresa criou um agente com IA para responder a dúvidas de clientes com base em manuais de produtos.
+Qual estratégia pode aumentar a confiança dos clientes nas respostas do agente?
+  0) Escrever o nível de confiança na resposta
+  1) Incluir links para os manuais de produtos referenciados na resposta
+  2) Criar um avatar do agente com aparência de computador
+  3) Treinar o agente para responder no estilo de linguagem da empresa
+#235 Um hospital desenvolveu um sistema de IA que fornece recomendações de tratamento personalizadas. O sistema deve apresentar a justificativa das recomendações e tornar os insights acessíveis a médicos e pacientes.
+Qual princípio de design centrado no ser humano esse cenário apresenta?
+  0) Explicabilidade
+  1) Privacidade e segurança
+  2) Equidade (fairness)
+  3) Governança de dados
+#236 Qual afirmação apresenta uma vantagem de usar Retrieval Augmented Generation (RAG) em tarefas de processamento de linguagem natural (NLP)?
+  0) O RAG pode usar fontes de conhecimento externas para gerar respostas mais precisas e informativas.
+  1) O RAG foi projetado para acelerar o treinamento de modelos de linguagem.
+  2) O RAG é usado principalmente em tarefas de reconhecimento de fala.
+  3) O RAG é uma técnica de aumento de dados para tarefas de visão computacional.
+#237 Uma empresa criou um modelo personalizado fazendo fine-tuning de um LLM do Amazon Bedrock. A empresa quer implantá-lo em produção para atender a um volume constante de requisições por minuto.
+Qual solução atende a esses requisitos com o MELHOR custo-benefício?
+  0) Implantar o modelo em uma instância Amazon EC2 otimizada para computação.
+  1) Usar o modelo com throughput on-demand no Amazon Bedrock.
+  2) Armazenar o modelo no Amazon S3 e hospedá-lo com AWS Lambda.
+  3) Comprar Provisioned Throughput para o modelo no Amazon Bedrock.
+#238 Qual técnica envolve treinar modelos de IA com conjuntos de dados rotulados para adaptá-los à terminologia e aos requisitos de um setor específico?
+  0) Aumento de dados (data augmentation)
+  1) Fine-tuning (ajuste fino)
+  2) Quantização de modelo
+  3) Continuous pre-training (pré-treinamento contínuo)
+#239 Uma empresa está criando um agente para sua aplicação usando o Amazon Bedrock Agents. O agente funciona bem, mas a empresa quer melhorar sua precisão fornecendo alguns exemplos específicos.
+Qual solução atende a esses requisitos?
+  0) Modificar os advanced prompts do agente para incluir os exemplos.
+  1) Criar um guardrail para o agente que inclua os exemplos.
+  2) Usar o Amazon SageMaker Ground Truth para rotular os exemplos.
+  3) Executar um script no AWS Lambda que adicione os exemplos ao conjunto de treinamento.
+#240 Qual opção é um benefício de usar infraestrutura como código (IaC) em operações de machine learning (MLOps)?
+  0) A IaC elimina a necessidade de ajuste de hiperparâmetros.
+  1) A IaC sempre provisiona instâncias de computação potentes, contribuindo para modelos mais precisos.
+  2) A IaC simplifica a implantação de cargas de trabalho de ML escaláveis e consistentes na nuvem.
+  3) A IaC minimiza os gastos totais implantando apenas instâncias de baixo custo.
+#241 Uma empresa quer fazer fine-tuning de um foundation model (FM) para responder perguntas de um domínio específico, usando fine-tuning baseado em instruções.
+Como a empresa deve preparar os dados de treinamento?
+  0) Reunir documentos internos e materiais específicos do setor e mesclá-los em um único arquivo.
+  1) Coletar avaliações externas da empresa em várias fontes online e rotular manualmente cada uma como positiva ou negativa.
+  2) Criar pares de perguntas e respostas que abordem especificamente temas do domínio de atuação da empresa.
+  3) Criar prompts few-shot instruindo o modelo a responder apenas sobre conhecimento do domínio.
+#242 Qual técnica de ML garante conformidade e privacidade dos dados ao treinar modelos de IA na AWS?
+  0) Aprendizado por reforço
+  1) Aprendizado por transferência
+  2) Aprendizado federado (federated learning)
+  3) Aprendizado não supervisionado
+#243 Uma empresa precisa personalizar um modelo base hospedado no Amazon Bedrock.
+Selecione o método de personalização de modelo correto da lista para cada requisito. Cada método pode ser selecionado uma ou mais vezes.
+  R0) A empresa quer melhorar o desempenho do modelo em tarefas e exemplos específicos.
+  R1) A empresa quer melhorar o conhecimento de domínio do modelo fornecendo documentos específicos.
+  R2) A empresa quer retreinar o modelo com mais dados não rotulados ao longo do tempo.
+  C0) Continued pre-training (pré-treinamento contínuo)
+  C1) Fine-tuning (ajuste fino)
+#244 Uma fabricante tem uma aplicação que coleta reclamações de consumidores em fontes públicas e usa lógica complexa e fixa no código (hard-coded) para processá-las. A empresa quer escalar essa lógica para outros mercados e linhas de produtos.
+Qual vantagem os modelos de IA generativa oferecem nesse cenário?
+  0) Previsibilidade das saídas
+  1) Adaptabilidade
+  2) Menor sensibilidade a mudanças nas entradas
+  3) Explicabilidade
+#245 Uma empresa financeira quer sinalizar toda atividade de cartão de crédito como possivelmente fraudulenta ou não fraudulenta com base nos dados das transações.
+Qual tipo de modelo de ML atende a esses requisitos?
+  0) Regressão
+  1) Difusão
+  2) Classificação binária
+  3) Classificação multiclasse
+#246 Uma empresa está projetando um chatbot de atendimento usando um LLM com fine-tuning e quer garantir que o chatbot siga características de IA responsável.
+Selecione a característica de IA responsável correta da lista para cada ação de design. Cada característica pode ser selecionada uma vez ou nenhuma.
+  R0) Anonimizar informações pessoais na preparação dos dados de treinamento
+  R1) Projetar o chatbot para fornecer decisões explicáveis
+  R2) Usar o Amazon Bedrock Guardrails para evitar saídas nocivas e uso indevido do chatbot
+  C0) Governança
+  C1) Privacidade e segurança
+  C2) Segurança (safety)
+  C3) Transparência
+#247 Um hospital quer usar uma solução de IA generativa com funcionalidade de fala para texto (speech-to-text) para ajudar a melhorar as habilidades dos funcionários ao ditar notas clínicas.
+Qual serviço da AWS atende a esses requisitos?
+  0) Amazon Q Developer
+  1) Amazon Polly
+  2) Amazon Rekognition
+  3) AWS HealthScribe
+#248 Qual tipo de modelo de IA faz previsões numéricas?
+  0) Difusão
+  1) Regressão
+  2) Transformer
+  3) Multimodal
+#249 Uma empresa quer usar recursos do Amazon SageMaker em vários casos de uso.
+Selecione o recurso do SageMaker correto da lista para cada caso de uso. Cada recurso pode ser selecionado uma vez ou nenhuma.
+  R0) Preparar dados por meio de uma interface visual, sem código
+  R1) Encontrar e usar uma solução pronta para detecção de fraudes
+  R2) Criar conjuntos de dados rotulados com intervenção humana
+  C0) SageMaker Canvas
+  C1) SageMaker Feature Store
+  C2) SageMaker Ground Truth
+  C3) SageMaker JumpStart
+  C4) SageMaker Model Monitor
+#250 Qual é o propósito dos vector embeddings em um modelo de linguagem grande (LLM)?
+  0) Dividir o texto em partes de dados gerenciáveis
+  1) Agrupar um conjunto de caracteres para ser tratado como uma única unidade
+  2) Permitir comparar textos matematicamente
+  3) Fornecer a contagem de cada palavra da entrada
+#251 Uma empresa quer fazer fine-tuning de um foundation model (FM) usando serviços da AWS e precisa garantir que seus dados permaneçam privados e seguros na Região AWS de origem onde estão armazenados.
+Qual combinação de etapas atenderá a esses requisitos com o MELHOR custo-benefício? (Escolha duas.)
+  0) Hospedar o modelo on-premises usando o AWS Outposts.
+  1) Usar a API do Amazon Bedrock.
+  2) Usar o AWS PrivateLink e uma VPC.
+  3) Hospedar a API do Amazon Bedrock on-premises.
+  4) Usar logs e métricas do Amazon CloudWatch.
+#252 Uma empresa financeira usa a AWS para hospedar seus modelos de IA generativa e precisa gerar relatórios que comprovem a aderência a regulamentações internacionais sobre o tratamento de dados sensíveis de clientes.
+Qual serviço da AWS atende a esses requisitos?
+  0) Amazon Macie
+  1) AWS Artifact
+  2) AWS Secrets Manager
+  3) AWS Config
+#253 Uma empresa médica quer modernizar sua aplicação local de processamento de informações, usando IA generativa para responder perguntas médicas de pacientes.
+Qual serviço da AWS a empresa deve usar para garantir IA responsável na aplicação?
+  0) Guardrails for Amazon Bedrock
+  1) Amazon Inspector
+  2) Amazon Rekognition
+  3) AWS Trusted Advisor
+#254 Qual métrica é usada para avaliar o desempenho de foundation models (FMs) em tarefas de resumo de texto?
+  0) F1 score
+  1) Bilingual Evaluation Understudy (BLEU) score
+  2) Acurácia
+  3) Erro quadrático médio (MSE)
+#255 Qual é o benefício de fazer fine-tuning de um foundation model (FM)?
+  0) O fine-tuning reduz o tamanho e a complexidade do FM e permite uma inferência mais lenta.
+  1) O fine-tuning usa dados de treinamento específicos para retreinar o FM do zero e adaptá-lo a um caso de uso.
+  2) O fine-tuning mantém o conhecimento do FM atualizado pré-treinando-o com dados mais recentes.
+  3) O fine-tuning melhora o desempenho do FM em uma tarefa específica, treinando-o adicionalmente com novos dados rotulados.
+#256 Uma empresa quer que as respostas do seu chatbot sigam o tom desejado pela marca. Ela tem 100 exemplos de conversas de alta qualidade entre atendentes e clientes e quer usar esses dados para incorporar o tom da empresa às respostas.
+Qual solução atende a esses requisitos?
+  0) Usar o Amazon Personalize para gerar respostas.
+  1) Criar um job de pré-treinamento no Amazon SageMaker HyperPod.
+  2) Hospedar o modelo no Amazon SageMaker e usar TensorRT para implantação do LLM.
+  3) Criar um job de fine-tuning no Amazon Bedrock.
+#257 Uma empresa de e-commerce usa um chatbot com IA para automatizar o envio de pedidos. O chatbot fica disponível no site da empresa 24 horas por dia, 7 dias por semana.
+Qual opção é uma vulnerabilidade de entrada do sistema de IA que a empresa precisa resolver antes de disponibilizar o chatbot?
+  0) Vazamento de dados (data leakage)
+  1) Prompt injection (injeção de prompt)
+  2) Alucinações do modelo de linguagem grande (LLM)
+  3) Concept drift (desvio de conceito)
+#258 Uma rede social quer impedir que usuários publiquem conteúdo discriminatório em seu aplicativo, usando o Amazon Bedrock como parte da solução.
+Como a empresa pode usar o Amazon Bedrock para atender a esses requisitos?
+  0) Permitir que os usuários interajam com base em suas preferências.
+  1) Bloquear interações relacionadas a tópicos predefinidos.
+  2) Restringir as conversas dos usuários a tópicos predefinidos.
+  3) Fornecer uma variedade de respostas para escolha, visando engajamento.
+#260 Em qual etapa do ciclo de vida de um modelo de IA generativa são realizados testes para examinar a precisão do modelo?
+  0) Implantação
+  1) Seleção de dados
+  2) Fine-tuning
+  3) Avaliação
+#261 Qual afirmação descreve corretamente embeddings em IA generativa?
+  0) Embeddings representam dados como vetores de alta dimensionalidade que capturam relações semânticas.
+  1) Embeddings são uma técnica que pesquisa dados para encontrar a informação mais útil para responder perguntas em linguagem natural.
+  2) Embeddings reduzem os requisitos de hardware de um modelo usando um tipo de dado menos preciso para pesos e ativações.
+  3) Embeddings permitem armazenar e recuperar dados para aplicações de IA generativa.
+#262 Uma empresa quer adicionar IA generativa à sua aplicação integrando um LLM. As respostas do LLM devem ser as mais determinísticas e estáveis possíveis.
+Qual solução atende a esses requisitos?
+  0) Configurar a aplicação para definir automaticamente o parâmetro temperature como 0 ao enviar o prompt ao LLM.
+  1) Configurar a aplicação para adicionar automaticamente "torne sua resposta determinística" ao final do prompt antes de enviá-lo ao LLM.
+  2) Configurar a aplicação para adicionar automaticamente "torne sua resposta determinística" no início do prompt antes de enviá-lo ao LLM.
+  3) Configurar a aplicação para definir automaticamente o parâmetro temperature como 1 ao enviar o prompt ao LLM.
+#263 Uma empresa precisa escolher um modelo de IA generativa para criar uma aplicação que responda aos usuários em tempo real.
+Qual característica do modelo a empresa deve considerar para atender a esses requisitos?
+  0) Complexidade do modelo
+  1) Velocidade de inovação
+  2) Velocidade de inferência
+  3) Tempo de treinamento
+#264 Qual termo se refere às instruções dadas aos foundation models (FMs) para que forneçam uma resposta mais precisa a uma pergunta?
+  0) Prompt
+  1) Direção
+  2) Diálogo
+  3) Tradução
+#265 Uma varejista quer criar um modelo de ML para recomendar produtos aos clientes, seguindo práticas responsáveis.
+Qual prática a empresa deve aplicar ao coletar dados para diminuir o viés do modelo?
+  0) Usar dados apenas de clientes que correspondam ao perfil demográfico geral da base de clientes.
+  1) Coletar dados de clientes que tenham histórico de compras.
+  2) Garantir que os dados sejam equilibrados e coletados de um grupo diverso.
+  3) Garantir que os dados venham de um conjunto de dados público.
+#266 Uma empresa está desenvolvendo um modelo de ML para prever a evasão de clientes (churn).
+Qual métrica de avaliação medirá o desempenho do modelo em uma tarefa de classificação binária como a previsão de churn?
+  0) F1 score
+  1) Erro quadrático médio (MSE)
+  2) R-quadrado (R²)
+  3) Tempo usado para treinar o modelo

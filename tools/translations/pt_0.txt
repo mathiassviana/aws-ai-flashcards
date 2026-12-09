@@ -1,0 +1,304 @@
+#57 Uma empresa usa um modelo pré-treinado de código aberto para analisar o sentimento dos usuários sobre um produto recém-lançado.
+Qual ação a empresa deve realizar, de acordo com as boas práticas de MLOps?
+  0) Usar deep learning para realizar o ajuste de hiperparâmetros.
+  1) Monitorar continuamente as saídas em produção.
+  2) Coletar avaliações de usuários e rotular cada uma como positiva ou negativa.
+  3) Realizar feature engineering no conjunto de dados de entrada.
+#58 Uma empresa usa um foundation model (FM) do Amazon Bedrock para resumir documentos em um caso de uso interno. A empresa treinou um modelo personalizado no Amazon Bedrock para melhorar a qualidade dos resumos. A empresa precisa de uma solução para usar o modelo personalizado no Amazon Bedrock.
+Qual solução atenderá a esse requisito?
+  0) Atualizar o status de aprovação da versão do modelo para Approved.
+  1) Registrar o modelo no Amazon SageMaker Model Registry.
+  2) Implantar o modelo personalizado em um endpoint do Amazon SageMaker AI para inferência em tempo real.
+  3) Comprar Provisioned Throughput para o modelo personalizado.
+#59 Uma empresa deseja usar modelos de linguagem grandes (LLMs) para criar um chatbot. O chatbot ajudará clientes com dúvidas sobre produtos, rastreamento de pedidos e devoluções. O chatbot deve ser capaz de processar entradas de texto e de imagem para gerar respostas.
+Qual serviço da AWS atende a esses requisitos?
+  0) Amazon Bedrock
+  1) Amazon Rekognition
+  2) Amazon Q
+  3) Amazon Comprehend
+#60 Uma empresa deseja aumentar a produtividade dos funcionários usando uma solução de IA generativa para escrever código de teste de aplicações de software.
+Qual solução atenderá a esses requisitos com o MENOR esforço operacional?
+  0) Amazon Q Business
+  1) Amazon Q Developer
+  2) Amazon Bedrock Agents
+  3) Amazon SageMaker Clarify
+#61 Qual serviço da AWS ajuda a selecionar foundation models (FMs) para casos de uso de IA generativa?
+  0) Amazon Personalize
+  1) Amazon Bedrock
+  2) Amazon Rekognition
+  3) Amazon Q Developer
+#62 Uma empresa deseja personalizar um foundation model (FM). A empresa quer entender os métodos de personalização e os tipos de dados disponíveis.
+Selecione o método de personalização correto da lista para cada descrição. Selecione cada método uma vez.
+  R0) Fornecer dados rotulados para personalizar um modelo e melhorar o desempenho em tarefas específicas.
+  R1) Fornecer dados não rotulados para personalizar um FM para um domínio específico.
+  R2) Transferir conhecimento de um modelo maior e mais inteligente para um modelo menor.
+  C0) Continued pre-training (pré-treinamento contínuo)
+  C1) Distillation (destilação)
+  C2) Fine-tuning (ajuste fino)
+#63 Qual opção é uma desvantagem de usar modelos de IA generativa em sistemas de produção?
+  0) Comportamento determinístico e consistente
+  1) Requisitos de recursos computacionais desprezíveis
+  2) Alucinações e imprecisões
+  3) Possível alta precisão e confiabilidade
+#64 Uma empresa deseja usar foundation models (FMs) para desenvolver e implantar um modelo de IA.
+Qual serviço ou recurso da AWS atenderá a esses requisitos com o MENOR esforço de desenvolvimento?
+  0) Amazon SageMaker AI
+  1) Amazon Bedrock PartyRock
+  2) Amazon Q Developer
+  3) Amazon Bedrock
+#65 Uma empresa financeira armazena padrões de comportamento fraudulento em um banco de dados. A empresa usa esses dados para conduzir investigações.
+A empresa deseja usar uma solução de ML baseada em grafos para desenvolver uma ferramenta de IA que auxilie nessas investigações.
+Qual serviço da AWS atenderá a esses requisitos?
+  0) Amazon Neptune
+  1) Amazon OpenSearch Service
+  2) Amazon Aurora
+  3) Amazon MemoryDB
+#66 Um profissional de IA está usando LLM-as-a-judge no Amazon Bedrock para avaliar a qualidade das respostas de um agente em produção. Ele deseja aplicar uma métrica integrada que avalie o quão completamente as respostas abordam todas as partes de cada prompt ou pergunta.
+Qual métrica atenderá a esses requisitos?
+  0) Completeness (completude)
+  1) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
+  2) Following instructions (seguir instruções)
+  3) Refusal (recusa)
+#67 Uma empresa está criando uma aplicação de IA generativa com um foundation model (FM). A aplicação precisa gerar e-mails de marketing automaticamente. A empresa quer que o texto gerado seja criativo e curto.
+Qual configuração de parâmetros de inferência atenderá a esses requisitos?
+  0) Diminuir a temperature e o tamanho da resposta.
+  1) Diminuir a temperature e aumentar o tamanho da resposta.
+  2) Aumentar a temperature e diminuir o tamanho da resposta.
+  3) Aumentar a temperature e o tamanho da resposta.
+#68 Uma empresa está usando IA para criar um site de recomendação de brinquedos que sugere itens com base nos interesses e na idade do cliente. A empresa percebe que a IA tende a sugerir brinquedos com estereótipos de gênero.
+Qual serviço ou recurso da AWS a empresa deve usar para investigar o viés?
+  0) Amazon Rekognition
+  1) Amazon SageMaker Clarify
+  2) Amazon Comprehend
+  3) Amazon Q Developer
+#69 Uma empresa tem uma equipe de profissionais de IA que cria e mantém aplicações de IA em uma conta AWS. A empresa deve manter registros das ações que cada profissional realiza na conta AWS para fins de auditoria.
+Qual serviço da AWS atenderá a esses requisitos?
+  0) AWS Trusted Advisor
+  1) AWS CloudTrail
+  2) AWS Audit Manager
+  3) AWS Config
+#70 Uma empresa deseja usar IA para orçamentos. A empresa fez um orçamento manualmente e outro usando um modelo de IA, e os comparou para avaliar o desempenho do modelo. O orçamento do modelo de IA apresentou números incorretos.
+Qual opção representa o problema do modelo de IA?
+  0) Interpretabilidade
+  1) Alucinações
+  2) Segurança (safety)
+  3) Custo
+#71 Uma empresa treina modelos de geração de imagem e texto no Amazon SageMaker AI e os disponibiliza usando o Amazon Bedrock. A empresa deve manter um registro à prova de adulteração e consultável de todas as chamadas de API do SageMaker AI, do Amazon Bedrock e do AWS Identity and Access Management (IAM).
+Qual serviço da AWS atenderá a esses requisitos?
+  0) AWS CloudTrail Lake
+  1) AWS Trusted Advisor
+  2) Amazon Macie
+  3) Amazon Inspector
+#72 Qual tipo de técnica de ML oferece a MAIOR explicabilidade?
+  0) Rede neural
+  1) Random cut forest (RCF)
+  2) Máquinas de vetores de suporte (SVM)
+  3) Regressão linear
+#73 Uma empresa está criando uma solução de IA personalizada no Amazon SageMaker Studio para analisar transações financeiras em busca de fraudes em tempo real. A empresa precisa garantir que a conectividade do SageMaker Studio com o Amazon Bedrock passe pela VPC da empresa.
+Qual solução atende a esses requisitos?
+  0) Configurar funções e políticas do AWS Identity and Access Management (IAM) para o SageMaker Studio acessar o Amazon Bedrock.
+  1) Configurar o Amazon Macie como proxy das requisições do SageMaker Studio para o Amazon Bedrock.
+  2) Configurar endpoints do AWS PrivateLink para os endpoints de API do Amazon Bedrock na VPC à qual o SageMaker Studio está conectado.
+  3) Configurar uma nova VPC para o uso do Amazon Bedrock e registrar as VPCs como pares (peering).
+#74 Uma empresa de educação deseja criar uma aplicação de tutor particular. Os usuários poderão digitar um texto ou enviar a foto de uma questão. A aplicação responderá com uma resposta escrita e uma explicação dessa resposta.
+Qual tipo de modelo atende a esses requisitos?
+  0) Modelo de difusão
+  1) Modelo de visão computacional
+  2) LLM multimodal
+  3) Modelo de texto para fala (text-to-speech)
+#75 Qual técnica de IA combina modelos de linguagem grandes (LLMs) com bases de conhecimento externas para melhorar a precisão das respostas?
+  0) Aprendizado por transferência (transfer learning)
+  1) Retrieval Augmented Generation (RAG)
+  2) Processamento de linguagem natural (NLP)
+  3) Aprendizado por reforço (RL)
+#76 Uma empresa implantou uma aplicação de IA em produção na AWS. As respostas da aplicação ficaram menos precisas com o tempo.
+A empresa precisa de uma solução que envie alertas quando o desempenho da aplicação sofrer desvio (drift).
+Qual serviço ou recurso da AWS atenderá a esse requisito?
+  0) Amazon SageMaker Model Monitor
+  1) Amazon Rekognition
+  2) Amazon Augmented AI (Amazon A2I)
+  3) AWS Trusted Advisor
+#77 Uma empresa armazena seus conjuntos de dados de IA em buckets do Amazon S3. A empresa quer compartilhar esses buckets com parceiros de negócio e precisa evitar o compartilhamento acidental de dados sensíveis.
+Qual serviço da AWS a empresa deve usar para descobrir dados sensíveis no conjunto de dados?
+  0) Amazon Macie
+  1) Amazon Textract
+  2) AWS Data Exchange
+  3) Amazon Kendra
+#78 O que é continued pre-training (pré-treinamento contínuo)?
+  0) O processo de fornecer dados não rotulados a um modelo de linguagem pré-treinado para melhorar o conhecimento de domínio do modelo
+  1) O processo de treinar um modelo de linguagem do zero em um conjunto de dados específico
+  2) O processo de fazer fine-tuning de um modelo de linguagem pré-treinado com dados rotulados para uma tarefa específica
+  3) O processo de avaliar o desempenho de um modelo de linguagem pré-treinado em um conjunto de teste
+#79 Uma imobiliária está desenvolvendo um modelo de ML para prever preços de imóveis usando dados de vendas e marketing. A empresa quer usar feature engineering para criar um modelo que faça previsões precisas.
+Qual abordagem atenderá a esses requisitos?
+  0) Entender padrões por meio de visualização de dados.
+  1) Criar ou selecionar features (atributos) relevantes para o treinamento do modelo.
+  2) Coletar dados de várias fontes.
+  3) Ajustar os hiperparâmetros do modelo.
+#80 Qual afirmação descreve um caso de uso de IA generativa para modelos multimodais?
+  0) Implantar várias versões escaláveis e econômicas de um modelo.
+  1) Processar grandes volumes de dados para treinar vários modelos.
+  2) Escrever código em várias linguagens de programação.
+  3) Processar diferentes tipos de dados, como imagens, áudio e vídeo.
+#81 Qual termo representa a velocidade com que um foundation model (FM) pré-treinado processa requisições e entrega a saída?
+  0) Janela de contexto (context window)
+  1) Fine-tuning
+  2) Latência de inferência
+  3) Tamanho do modelo
+#82 Uma empresa está usando uma grande coleção de dados da web para produzir um modelo de linguagem grande (LLM). A empresa faz uma inicialização aleatória dos pesos do modelo e, em seguida, ajusta o modelo aos dados por meio de uma função objetivo de modelagem de linguagem.
+Qual etapa do processo de treinamento esse cenário descreve?
+  0) Seleção de modelo
+  1) Fine-tuning
+  2) Pré-treinamento (pre-training)
+  3) Implantação
+#83 Uma empresa está criando uma aplicação de assistente de IA e deve implementar um processo central de governança para o projeto, garantindo alinhamento às práticas de IA responsável.
+Selecione e ordene as etapas da lista para descrever corretamente a implementação de um processo central de governança para esse caso de uso. Selecione cada etapa uma vez.
+  R0) Etapa 1
+  R1) Etapa 2
+  R2) Etapa 3
+  C0) Determinar metas, riscos e políticas de governança.
+  C1) Montar um grupo multifuncional de governança de IA.
+  C2) Configurar mecanismos de monitoramento do modelo.
+#84 Uma empresa financeira está treinando um modelo de IA generativa para prever resultados de pedidos de empréstimo. O conjunto de treinamento é pequeno e classifica os solicitantes como "mais jovens", "meia-idade" ou "mais velhos". A maioria dos indivíduos é classificada como "meia-idade".
+A empresa remove a feature de faixa etária do conjunto de treinamento.
+Qual comportamento do modelo provavelmente ocorrerá como resultado dessa mudança?
+  0) O modelo preverá com precisão os resultados para todas as idades.
+  1) O modelo exigirá menos dados de treinamento.
+  2) O modelo preverá de forma imprecisa os resultados para os grupos mais jovens e mais velhos.
+  3) O modelo preverá resultados precisos apenas para os grupos mais jovens.
+#85 Às vezes, modelos de IA generativa geram dados não relacionados à entrada ou à tarefa.
+Qual termo é usado para essa desvantagem do uso de IA generativa em problemas de negócio?
+  0) Interpretabilidade
+  1) Viés de dados
+  2) Alucinações
+  3) Não determinismo
+#86 Uma empresa deseja implantar um sistema de IA seguro com acesso controlado. O sistema deve permitir que apenas pessoal autorizado acesse os dados de treinamento do modelo.
+Qual serviço da AWS atenderá a esses requisitos?
+  0) AWS Key Management System (AWS KMS)
+  1) Amazon Redshift
+  2) AWS Identity and Access Management (IAM)
+  3) Amazon EMR
+#87 Uma empresa planeja criar um modelo de IA para sua base global de clientes e quer treiná-lo com um conjunto de dados que reflita a diversidade dos usuários.
+Qual ação atenderá a esse requisito?
+  0) Superamostrar (oversample) os dados da classe majoritária.
+  1) Usar um conjunto de dados regional com dados completos.
+  2) Equilibrar a representação das classes no conjunto de dados.
+  3) Descartar registros da classe minoritária.
+#88 Uma empresa deseja implementar um único ambiente para desenvolvimento de dados e de IA. Desenvolvedores de diferentes equipes devem conseguir acessar o ambiente e trabalhar juntos, criando e compartilhando modelos e aplicações de IA generativa com segurança.
+Qual solução da AWS atenderá a esses requisitos?
+  0) Amazon SageMaker Unified Studio
+  1) Amazon Q Developer
+  2) Amazon Lex
+  3) Amazon Bedrock PartyRock
+#89 Uma empresa implanta um foundation model (FM) e percebe que ele está respondendo a perguntas de usuários sobre política. A empresa quer garantir que o modelo não envie respostas a perguntas políticas.
+Qual solução da AWS atenderá a esse requisito?
+  0) Amazon SageMaker Model Monitor
+  1) Amazon SageMaker Clarify
+  2) Amazon Bedrock Agents
+  3) Amazon Bedrock Guardrails
+#90 Uma empresa deseja usar seus documentos como base de conhecimento para um modelo de linguagem grande (LLM) em uma solução de Retrieval Augmented Generation (RAG).
+Qual solução atenderá a esses requisitos?
+  0) Rotular os dados dos documentos com metadados.
+  1) Criptografar cada documento com chaves de criptografia.
+  2) Criar embeddings a partir de trechos (chunks) dos documentos.
+  3) Gerar codificação one-hot para cada documento.
+#91 Qual serviço da AWS cria relatórios de business intelligence e gera automaticamente resumos executivos com base nos dados fornecidos pelos usuários?
+  0) Amazon Q in QuickSight
+  1) Amazon Textract
+  2) Amazon Rekognition
+  3) Amazon Polly
+#92 Uma empresa desenvolveu um modelo de rede neural para substituir um modelo de árvore de decisão existente. A rede neural tem maior precisão de previsão, porém seu processo de decisão não é tão explicável quanto o da árvore de decisão.
+Qual troca (tradeoff) a empresa está fazendo ao adotar a rede neural?
+  0) Maior desempenho em troca de menor portabilidade
+  1) Maior conformidade em troca de menor interpretabilidade
+  2) Maior desempenho em troca de menor interpretabilidade
+  3) Maior portabilidade em troca de menor interpretabilidade
+#93 Uma empresa está usando um foundation model (FM) para gerar slogans de marketing criativos para vários produtos. A empresa quer reutilizar um template padrão com instruções comuns, mas precisa adicionar descrições curtas de cada produto.
+Qual solução do Amazon Bedrock atenderá a esses requisitos?
+  0) Knowledge Bases
+  1) Prompt management
+  2) Cross-region inference
+  3) Model evaluation
+#94 Qual resultado decorre do aumento da transparência do modelo?
+  0) Menor necessidade de etapas de validação do modelo
+  1) Eliminação dos requisitos de monitoramento de conformidade regulatória
+  2) Remoção automática de todo o viés das previsões do modelo
+  3) Maior capacidade de identificar vieses e melhorar a governança do modelo
+#95 Uma empresa deseja melhorar um modelo de linguagem grande (LLM) para moderação de conteúdo em até 3 meses. O modelo deve moderar conteúdo de acordo com os valores e a ética da empresa e também lidar com tendências emergentes e novos tipos de conteúdo problemático.
+Qual solução atenderá a esses requisitos?
+  0) Realizar continued pre-training com grande quantidade de conteúdo textual da internet.
+  1) Fazer fine-tuning do LLM com um conjunto diversificado de diretrizes éticas gerais de várias fontes.
+  2) Realizar aprendizado por reforço com feedback humano (RLHF) usando entradas em tempo real de moderadores qualificados.
+  3) Criar um conjunto de dados de alta qualidade com decisões históricas de moderação.
+#96 Uma empresa usa um modelo de linguagem grande (LLM) do Amazon Bedrock em uma aplicação. Durante os testes, a empresa observa saídas diferentes para a mesma entrada.
+Qual é a causa MAIS provável desse problema?
+  0) O LLM está agindo de forma determinística.
+  1) Os guardrails do LLM não estão configurados corretamente.
+  2) O LLM está agindo de forma não determinística.
+  3) O LLM tem vulnerabilidades de segurança.
+#97 Uma empresa está criando um modelo para rotular transações de cartão de crédito. Ela possui grande volume de dados de transações de exemplo, mas a maioria não está rotulada. Os dados não contêm informações confidenciais.
+A empresa precisa obter dados de exemplo rotulados para fazer fine-tuning do modelo.
+Quais soluções atenderão a esses requisitos? (Escolha duas.)
+  0) Usar um modelo de reconhecimento óptico de caracteres (OCR) treinado em amostras rotuladas para rotular as amostras não rotuladas.
+  1) Executar jobs de inferência em lote nos dados não rotulados.
+  2) Executar um job de treinamento do Amazon SageMaker AI que use a biblioteca PyTorch Distributed para rotular dados.
+  3) Executar um job de rotulagem do Amazon SageMaker AI.
+  4) Usar um job de rotulagem do Amazon SageMaker Ground Truth com trabalhadores do Amazon Mechanical Turk.
+#98 Uma empresa desenvolveu uma aplicação de assistente de IA para clientes usando Amazon Bedrock Agents. A empresa percebe que os agentes precisam de contexto adicional para tomar decisões consistentes e não estão acessando serviços externos para concluir reservas de viagem.
+A empresa precisa garantir que os agentes acessem contexto adicional quando necessário.
+Qual solução atenderá a esse requisito?
+  0) Zero-shot prompting
+  1) API personalizada para fornecer mais contexto
+  2) Negative prompting
+  3) Model Context Protocol (MCP)
+#99 Uma empresa tem vários conjuntos de dados históricos e deseja usar tecnologias de ML para processar cada um.
+Selecione a tecnologia de ML correta da lista para cada conjunto de dados. Selecione cada tecnologia uma vez ou nenhuma.
+  R0) Um conjunto de dados com avaliações de clientes em texto
+  R1) Um conjunto de dados com imagens de animais rotuladas com o nome da espécie
+  R2) Um conjunto de dados com volumes diários de vendas de produtos
+  C0) Visão computacional
+  C1) Processamento de linguagem natural (NLP)
+  C2) Aprendizado por reforço
+  C3) Previsão de séries temporais
+#100 Uma empresa deseja detectar ações de API não autorizadas em foundation models (FMs) no Amazon Bedrock.
+Qual solução atende a esses requisitos?
+  0) Criar dashboards no Amazon QuickSight para monitorar a segurança em nível de linha.
+  1) Monitorar o acesso de usuários usando o Amazon Personalize.
+  2) Usar o AWS Trusted Advisor para monitorar dados de entrada e saída do modelo.
+  3) Configurar o AWS CloudTrail para monitorar a atividade de API.
+#101 Uma empresa desenvolveu uma aplicação de IA generativa usando o Amazon Bedrock. A aplicação produz catálogos atualizados semanalmente. A empresa precisa escolher um modelo de preços para as atualizações semanais.
+Qual modelo de preços do Amazon Bedrock atende a esses requisitos com MELHOR custo-benefício?
+  0) On-Demand
+  1) Batch
+  2) Provisioned Throughput
+  3) Model evaluation
+#102 Um profissional de IA está criando prompts para um modelo Amazon Nova Canvas e deseja excluir certas características da saída gerada.
+Qual técnica de prompt atenderá a esse requisito?
+  0) Mask prompts (prompts de máscara)
+  1) Outpainting prompts
+  2) Inpainting prompts
+  3) Negative prompts (prompts negativos)
+#103 Uma empresa está criando um assistente de IA conversacional e planeja usar o Amazon Bedrock Guardrails para impedir que usuários tentem contornar as proteções de segurança do assistente.
+Qual tipo de política do Bedrock Guardrails atenderá a esse requisito?
+  0) Sensitive information filters (filtros de informações sensíveis)
+  1) Denied topics (tópicos negados)
+  2) Contextual grounding check (verificação de fundamentação contextual)
+  3) Prompt attacks (ataques de prompt)
+#104 Uma empresa implementou uma solução de modelo de linguagem grande (LLM) usando um modelo pré-treinado. A empresa precisa garantir que as respostas sejam transparentes e precisas, fundamentadas em informações factuais das fontes de dados oficiais da empresa.
+Qual técnica a empresa deve usar?
+  0) Retrieval Augmented Generation (RAG)
+  1) Aprendizado por reforço
+  2) Base de conhecimento estática
+  3) Engenharia de prompt
+#105 Uma empresa está implantando um sistema de aprovação de empréstimos com IA e deve cumprir regulamentações de governança de dados para IA.
+Qual solução atenderá a esses requisitos?
+  0) Usar apenas dados sintéticos no treinamento para evitar riscos de conformidade.
+  1) Implementar gerenciamento do ciclo de vida dos dados para rastrear e gerenciar os dados de treinamento de IA.
+  2) Modificar as saídas da IA com base nas preferências do usuário sem trilhas de auditoria.
+  3) Priorizar a otimização do tempo de inferência em vez dos requisitos de residência de dados.
+#106 Uma empresa criou um chatbot de IA que usa modelos de linguagem grandes (LLMs) para responder perguntas de usuários. A empresa quer manter privadas as instruções do LLM do chatbot.
+Qual risco de segurança a empresa deve considerar?
+  0) Envenenamento de dados (data poisoning)
+  1) Vazamento de prompt (prompt leakage)
+  2) Alucinações do LLM
+  3) Saída não fundamentada (ungroundedness)

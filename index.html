@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flashcards AWS AI Practitioner (AIF-C01)</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Flashcards AIF-C01</h1>
+      <span class="badge">AIF-C01</span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-mode="q" aria-selected="true">Questões</button>
+      <button role="tab" data-mode="c" aria-selected="false">Conceitos &amp; Analogias</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Filtros">
+      <input id="search" type="search" placeholder="Buscar (ex.: Guardrails, RAG, Clarify)…" aria-label="Buscar">
+      <select id="cat" aria-label="Tema"></select>
+      <select id="status" aria-label="Situação">
+        <option value="all">Todas</option>
+        <option value="new">Não vistas</option>
+        <option value="dont">Não sabia</option>
+        <option value="know">Sabia</option>
+      </select>
+      <button id="shuffle" class="ghost" title="Embaralhar a ordem">Embaralhar</button>
+      <span id="chip" class="chip" hidden></span>
+    </section>
+
+    <section class="stats" aria-live="polite">
+      <div class="progress"><div id="bar"></div></div>
+      <p id="statsText"></p>
+    </section>
+
+    <section id="stage" class="stage" aria-live="polite"></section>
+
+    <section class="controls">
+      <button id="prev" class="ghost" aria-label="Anterior">← Anterior</button>
+      <span id="counter"></span>
+      <button id="next" class="ghost" aria-label="Próxima">Próxima →</button>
+    </section>
+
+    <p class="hint">Atalhos: <kbd>Espaço</kbd> vira o cartão · <kbd>←</kbd> <kbd>→</kbd> navegam · <kbd>1</kbd> não sabia · <kbd>2</kbd> sabia ·
+      <button id="reset" class="link">zerar progresso</button></p>
+  </main>
+
+  <footer>AWS Certified AI Practitioner (AIF-C01)</footer>
+
+  <script src="data/concepts.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

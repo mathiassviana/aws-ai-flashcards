@@ -1,0 +1,9 @@
+#315 Selecione o serviço ou ferramenta da AWS correto da lista para cada caso de uso. Cada serviço ou ferramenta pode ser selecionado uma vez ou nenhuma.
+  R0) Aplicar feedback humano ao longo do ciclo de vida de ML para melhorar a precisão e a relevância dos modelos.
+  R1) Implementar proteções alinhadas às políticas de IA responsável.
+  R2) Detectar possíveis vieses durante a preparação dos dados e o treinamento do modelo.
+  C0) Amazon SageMaker Clarify
+  C1) Amazon SageMaker Ground Truth
+  C2) Amazon Bedrock Guardrails
+  C3) AWS CloudTrail
+  C4) AWS Trusted Advisor
